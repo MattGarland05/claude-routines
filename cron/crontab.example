@@ -1,0 +1,7 @@
+# Morning Briefing — weekdays at 6:30 AM EST (10:30 UTC during EDT / 11:30 UTC during EST)
+# Paste this line into `crontab -e`, adjusting REPO_DIR to your actual path.
+#
+# EDT (Mar–Nov):  30 10 * * 1-5
+# EST (Nov–Mar):  30 11 * * 1-5
+
+30 10 * * 1-5 cd /home/user/claude-routines && claude --dangerously-skip-permissions --print "$(cat routines/morning-briefing.md)" >> cron/morning-briefing.log 2>&1
